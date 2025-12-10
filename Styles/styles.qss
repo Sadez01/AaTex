@@ -1,0 +1,188 @@
+/* styles.qss */
+
+/* Estilo general para la ventana */
+QWidget {
+    background-color:#382424;
+}
+/* Estilo para los botones */
+QPushButton {
+    background-color: rgb(75, 0, 0);
+    color: rgb(255, 180, 180);
+    font-size: 10pt;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-style: outset;
+    border-color: rgb(100, 0, 0);
+    border-width: 2px;
+    border-radius: 10px;
+    padding: 10px;
+    width: 150px;
+}
+
+QPushButton:hover {
+    background-color: rgb(165, 1, 1);
+}
+
+QPushButton:pressed {
+    border-style: inset;
+    background-color: rgb(255, 32, 32);
+}
+
+QPushButton:disabled {
+    background-color: rgba(54, 28, 28, 0.5)
+}
+
+/* Estilo para el texto en QTextEdit */
+QTextEdit {
+    color: rgb(255, 180, 180);
+    background-color: rgb(141, 65, 65);
+    position: absolute;
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QLineEdit {
+    color: rgb(255, 180, 180);
+    background-color: #813a3a;
+    font-size: 10pt;
+    font-weight: bold;
+    border-radius: 10px;
+    width: 60px;
+    height:30px;
+}
+
+QLabel{
+    background-color: transparent;
+    color: rgb(255, 180, 180);
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QCheckBox{
+    background-color: transparent;
+    color: rgb(255, 180, 180);
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QTableWidget {
+    background-color: transparent; /* Color de fondo de la tabla */
+    color: rgb(255, 180, 180);
+    border: 1px solid #808080;
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QHeaderView::section {
+    background-color: #2e0101; /* Color de fondo del encabezado */
+    border: 1px solid #808080; /* Color del borde del encabezado */
+    color: rgb(255, 180, 180);
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QTableWidget::item:selected {
+    background-color: #df0000; /* Color de fondo de las celdas seleccionadas */
+}
+
+QProgressBar {
+    border: 1px solid grey;
+    border-radius: 5px; /* Redondea las esquinas */
+    background: #a00000;
+    color:rgb(255, 180, 180);
+    text-align: center;
+}
+QProgressBar::chunk {
+    background: rgb(32, 66, 0);
+}
+
+QSpinBox {
+    background-color: transparent;
+    color: rgb(255, 180, 180);
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QSpinBox::up-button {
+    subcontrol-position: right;
+    width: 20px;
+    height: 20px;
+    image: url('Icons/increase.png'); 
+}
+
+QSpinBox::down-button {
+    subcontrol-position: left;
+    width: 20px;
+    height: 20px;
+    image: url('Icons/decrease.png');
+}
+
+QSpinBox::up-arrow, QSpinBox::down-arrow { 
+    width: 0px;
+    height: 0px;
+}
+
+QDoubleSpinBox {
+    background-color: transparent;
+    color: rgb(255, 180, 180);
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QDoubleSpinBox::up-button {
+    subcontrol-position: right;
+    width: 20px;
+    height: 20px;
+    image: url('Icons/increase.png'); 
+}
+
+QDoubleSpinBox::down-button {
+    subcontrol-position: left;
+    width: 20px;
+    height: 20px;
+    image: url('Icons/decrease.png');
+}
+
+QDoubleSpinBox::up-arrow, QDoubleSpinBox::down-arrow { 
+    width: 0px;
+    height: 0px;
+}
+
+#style_menuBar {
+    background-color: #240000; /* Color de fondo */
+    border: 2px solid #a50000; /* Borde */
+    padding: 10px; /* Espacio interior */
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+#style_title {
+    background-color: #240000; /* Color de fondo */
+}
+
+#title_button{
+    background-color: rgb(75, 0, 0);
+    color: rgb(255, 131, 131);
+    border-radius: 0px;
+    border-top: none;
+    border-right: none;
+    padding: 10px;
+    width: 10px;
+}
+
+#check_button{
+    background-color: transparent;
+    border-style: none;
+    border-width: 0;
+    border-radius: 0;
+    padding: 0;
+    width: 150px;
+}
+
+#formulary{
+    background-color: #240000; /* Color de fondo */
+    border: 2px solid #a50000; /* Borde */
+    padding: 10px; /* Espacio interior */
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
